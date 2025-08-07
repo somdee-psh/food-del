@@ -1,0 +1,74 @@
+.header {
+    height: 34vw;
+    margin: 30px auto;
+    background: url('/header_img.png') no-repeat center center;
+    background-size: cover; /* Ensures the background covers the entire section */
+    position: relative;
+    border-radius: 20px; /* Adding smooth edges to match the rounded corners */
+    overflow: hidden; /* Ensures content stays within the rounded border */
+}
+
+.header-contents {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Aligns text to the left, as in the image */
+    gap: 1.5vw;
+    max-width: 45%; /* Adjusted to reflect text size */
+    bottom: 15%; /* Moves content higher to better match image layout */
+    left: 6vw;
+    animation: fadeIn 3s;
+}
+
+.header-contents h2 {
+    font-weight: 700; /* Increased font weight for more emphasis */
+    color: white;
+    font-size: max(4.5vw, 28px); /* Slightly increased minimum size */
+    line-height: 1.2; /* Ensures tighter line spacing */
+}
+
+.header-contents p {
+    color: white;
+    font-size: max(1.2vw, 16px); /* Increased font size for better readability */
+    line-height: 1.5; /* Increased line spacing */
+    max-width: 80%; /* Ensures the paragraph doesn't extend too far */
+}
+
+.header-contents button {
+    border: none;
+    color: #747474;
+    padding: 1vw 2.5vw; /* Slightly increased padding for a larger button */
+    background-color: white;
+    font-size: max(1.1vw, 14px); /* Adjusted for a slightly larger button text */
+    border-radius: 50px;
+    cursor: pointer; /* Adds pointer to indicate it's clickable */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth hover effect */
+}
+
+.header-contents button:hover {
+    background-color: #f0f0f0; /* Slightly darker on hover */
+    color: #333; /* Darker text on hover */
+}
+
+@media (max-width:1050px) {
+    .header{
+        height: 38vw;
+    }
+    .header-contents{
+        max-width:  45%;
+    }
+}
+
+@media (max-width:750px) {
+    
+    .header-contents{
+        max-width:  55%;
+    }
+    .header-contents p{
+        display: none;
+    }
+    .header-contents button{
+        padding: 2vw 4vw;
+    }
+}
+
